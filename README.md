@@ -45,4 +45,27 @@ The agent is trained using **Deep Q-Learning**, an off-policy **value-based** me
 
 ---
 
+## 🧩 Project Structure
+├── C3_W3_A1_Assignment.ipynb # Main Jupyter notebook
+├── README.md # Project documentation
+├── models/ # (Optional) Saved models and weights
+├── results/ # (Optional) Plots and training logs
+└── requirements.txt # (Optional) Dependencies list
+
+
+---
+
+## ⚙️ Setup Instructions
+
+1. **Clone the repository**
+```bash
+git clone https://github.com/yourusername/lunar-lander-dqn.git
+cd lunar-lander-dqn
+
+🧑‍💻 Author
+
+Hitesh Dokku
+Machine Learning Enthusiast | Reinforcement Learning Researcher
+📧 hitesh.dokku@gmail.com
+
 
