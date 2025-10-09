@@ -45,5 +45,4 @@ The agent is trained using **Deep Q-Learning**, an off-policy **value-based** me
 
 ---
 
-## 🧩 Project Structure
 
